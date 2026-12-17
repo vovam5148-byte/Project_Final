@@ -1,0 +1,14 @@
+C:\Users\hahah\Documents\OnlineStore\bin\Debug\net10.0\OnlineStore.exe
+C:\Users\hahah\Documents\OnlineStore\bin\Debug\net10.0\OnlineStore.deps.json
+C:\Users\hahah\Documents\OnlineStore\bin\Debug\net10.0\OnlineStore.runtimeconfig.json
+C:\Users\hahah\Documents\OnlineStore\bin\Debug\net10.0\OnlineStore.dll
+C:\Users\hahah\Documents\OnlineStore\bin\Debug\net10.0\OnlineStore.pdb
+C:\Users\hahah\Documents\OnlineStore\obj\Debug\net10.0\OnlineStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hahah\Documents\OnlineStore\obj\Debug\net10.0\OnlineStore.AssemblyInfoInputs.cache
+C:\Users\hahah\Documents\OnlineStore\obj\Debug\net10.0\OnlineStore.AssemblyInfo.cs
+C:\Users\hahah\Documents\OnlineStore\obj\Debug\net10.0\OnlineStore.csproj.CoreCompileInputs.cache
+C:\Users\hahah\Documents\OnlineStore\obj\Debug\net10.0\OnlineStore.dll
+C:\Users\hahah\Documents\OnlineStore\obj\Debug\net10.0\refint\OnlineStore.dll
+C:\Users\hahah\Documents\OnlineStore\obj\Debug\net10.0\OnlineStore.pdb
+C:\Users\hahah\Documents\OnlineStore\obj\Debug\net10.0\OnlineStore.genruntimeconfig.cache
+C:\Users\hahah\Documents\OnlineStore\obj\Debug\net10.0\ref\OnlineStore.dll
