@@ -11,9 +11,7 @@ internal class Program
         new(3, "Ноутбук Lenovo", "Электроника", 84990m, 4),
         new(4, "Футболка Basic", "Одежда", 1490m, 20),
         new(5, "Кроссовки Nike", "Одежда", 9990m, 6),
-        new(6, "Рюкзак городской", "Аксессуары", 3490m, 10),
-        new(7, "Книга «Чистый код»", "Книги", 1890m, 12),
-        new(8, "Настольная игра", "Развлечения", 2590m, 7)
+        new(6, "Рюкзак городской", "Аксессуары", 3490m, 10)
     };
 
     private static readonly List<CartItem> Cart = new();
@@ -26,7 +24,6 @@ internal class Program
         Console.InputEncoding = System.Text.Encoding.UTF8;
 
         Console.WriteLine("======================================");
-        Console.WriteLine("          ONLINE STORE");
         Console.WriteLine("     Магазин товаров онлайн");
         Console.WriteLine("======================================");
 
@@ -61,14 +58,10 @@ internal class Program
                 case "6":
                     RemoveFromCart();
                     break;
-                case "7":
-                    Checkout(customerName);
-                    break;
-                case "8":
                     ShowOrders(customerName);
                     break;
                 case "0":
-                    Console.WriteLine("Спасибо за покупки! До свидания.");
+                    Console.WriteLine("Спасибо за покупки!");
                     isRunning = false;
                     break;
                 default:
